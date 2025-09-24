@@ -1,8 +1,53 @@
 # Change Log - @azure/msal-common
 
-<!-- This log was last generated on Fri, 30 May 2025 17:59:15 GMT and should not be manually modified. -->
+<!-- This log was last generated on Wed, 24 Sep 2025 21:48:58 GMT and should not be manually modified. -->
 
 <!-- Start content -->
+
+## 15.7.1-alpha.0
+
+Wed, 24 Sep 2025 21:48:58 GMT
+
+### Major changes
+
+- Refactor AccountEntity into type #7674 (shylasummers@microsoft.com)
+- Remove deprecated functions and parameters (shylasummers@microsoft.com)
+- Move requests from MSAL Common to MSAL Node #7790 (joarroyo@microsoft.com)
+- Configuration changes to AuthOptions #7695 (joarroyo@microsoft.com)
+- Remove encodeExtraQueryParams from config #7701 (shylasummers@microsoft.com)
+- Rename fromNativeBroker to fromPlatformBroker #7940 (shylasummers@microsoft.com)
+- Remove all requested claims references (hemoral@microsoft.com)
+- Bump eslint-config-msal to v0.0.0
+- Bump msal-test-utils to v0.0.1
+- Bump rollup-msal to v0.0.0
+
+### Minor changes
+
+- Add correlationIds to cache APIs #7865 (thomas.norling@microsoft.com)
+- Remove queue time instrumentation #7747 (kshabelko@microsoft.com)
+- Deprecate claimsBasedCachingEnabled as part of Configuration change #7697 (joarroyo@microsoft.com)
+- Create eslint rule to check all error codes are documented #7860 (kshabelko@microsoft.com)
+- Decompose nested telemetry events #7818 (kshabelko@microsoft.com)
+- Decompose nested constants #7782 (kshabelko@microsoft.com)
+- Cache upgrade & rollback support (thomas.norling@microsoft.com)
+- Format logging strings for future minification #7999 (kshabelko@microsoft.com)
+- Move auth error messages out of the bundle #7744 (kshabelko@microsoft.com)
+- Instrument timed out and cancelled redirects #7989 (kshabelko@microsoft.com)
+- Update AccountInfo construction to include tenant-specific claims #7978 (hemoral@microsoft.com)
+
+### Patches
+
+- Add normalizeUrlForComparison utility function to handle URL encoding consistently (#7636) (copilot@github.com)
+- Adding new UX_NOT_ALLOWED suberror under InteractionRequired error type #7844 (lalimasharda@microsoft.com)
+- Remove RequestValidator class (thomas.norling@microsoft.com)
+- remove access tokens synchronously (thomas.norling@microsoft.com)
+- Fix v4 merge errors #7726 (joarroyo@microsoft.com)
+- Fix cache not used for getting token if scopes are empty (PR #7121) (198982749+Copilot@users.noreply.github.com)
+- Upgrade/rollback telemetry #7738 (thomas.norling@microsoft.com)
+
+### Changes
+
+- Mark package for prerelease (alpha) (msaljsbuilds@microsoft.com)
 
 ## 15.7.0
 

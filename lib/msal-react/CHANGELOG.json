@@ -2,6 +2,77 @@
   "name": "@azure/msal-react",
   "entries": [
     {
+      "date": "Wed, 24 Sep 2025 21:48:59 GMT",
+      "version": "3.0.13-alpha.0",
+      "tag": "@azure/msal-react_v3.0.13-alpha.0",
+      "comments": {
+        "prerelease": [
+          {
+            "author": "msaljsbuilds@microsoft.com",
+            "package": "@azure/msal-react",
+            "commit": "80df187338c226d1bb784dff563bb2f49295a78f",
+            "comment": "Mark package for prerelease (alpha)"
+          }
+        ],
+        "none": [
+          {
+            "author": "joarroyo@microsoft.com",
+            "package": "@azure/msal-react",
+            "commit": "3fa8bbb8bda3f6efcf7692c6bdfbf7b7a1f59869",
+            "comment": "Allow major change types for v5 updates #7647"
+          },
+          {
+            "author": "joarroyo@microsoft.com",
+            "package": "@azure/msal-react",
+            "commit": "3fa8bbb8bda3f6efcf7692c6bdfbf7b7a1f59869",
+            "comment": "Merge dev changes to v5 branch #7748"
+          }
+        ],
+        "patch": [
+          {
+            "author": "shylasummers@microsoft.com",
+            "package": "@azure/msal-react",
+            "commit": "3fa8bbb8bda3f6efcf7692c6bdfbf7b7a1f59869",
+            "comment": "Refactor AccountEntity into type #7674"
+          }
+        ],
+        "minor": [
+          {
+            "author": "kshabelko@microsoft.com",
+            "package": "@azure/msal-react",
+            "commit": "3fa8bbb8bda3f6efcf7692c6bdfbf7b7a1f59869",
+            "comment": "Format logging strings for future minification #7999"
+          }
+        ],
+        "major": [
+          {
+            "author": "shylasummers@microsoft.com",
+            "package": "@azure/msal-react",
+            "commit": "3fa8bbb8bda3f6efcf7692c6bdfbf7b7a1f59869",
+            "comment": "Remove support for old versions of Node and React #8014"
+          },
+          {
+            "author": "beachball",
+            "package": "@azure/msal-react",
+            "comment": "Bump @azure/msal-browser to v4.13.2-alpha.0",
+            "commit": "not available"
+          },
+          {
+            "author": "beachball",
+            "package": "@azure/msal-react",
+            "comment": "Bump eslint-config-msal to v0.0.0",
+            "commit": "not available"
+          },
+          {
+            "author": "beachball",
+            "package": "@azure/msal-react",
+            "comment": "Bump msal-test-utils to v0.0.1",
+            "commit": "not available"
+          }
+        ]
+      }
+    },
+    {
       "date": "Tue, 06 May 2025 22:47:43 GMT",
       "version": "3.0.12",
       "tag": "@azure/msal-react_v3.0.12",

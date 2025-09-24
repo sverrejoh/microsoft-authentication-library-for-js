@@ -1,8 +1,33 @@
 # Change Log - @azure/msal-node-extensions
 
-<!-- This log was last generated on Fri, 30 May 2025 22:36:45 GMT and should not be manually modified. -->
+<!-- This log was last generated on Wed, 24 Sep 2025 21:48:59 GMT and should not be manually modified. -->
 
 <!-- Start content -->
+
+## 1.5.15-alpha.0
+
+Wed, 24 Sep 2025 21:48:59 GMT
+
+### Major changes
+
+- Remove support for old versions of Node and React #8014 (shylasummers@microsoft.com)
+- Bump @azure/msal-common to v15.7.1-alpha.0
+- Bump eslint-config-msal to v0.0.0
+- Bump msal-test-utils to v0.0.1
+- Bump rollup-msal to v0.0.0
+
+### Minor changes
+
+- Decompose nested constants #7782 (kshabelko@microsoft.com)
+
+### Patches
+
+- Add handling for redirect URI based on platform #7939 (shylasummers@microsoft.com)
+- Rename fromNativeBroker to fromPlatformBroker #7940 (shylasummers@microsoft.com)
+
+### Changes
+
+- Mark package for prerelease (alpha) (msaljsbuilds@microsoft.com)
 
 ## 1.5.14
 

@@ -2,6 +2,317 @@
   "name": "@azure/msal-browser",
   "entries": [
     {
+      "date": "Wed, 24 Sep 2025 21:48:58 GMT",
+      "version": "4.13.2-alpha.0",
+      "tag": "@azure/msal-browser_v4.13.2-alpha.0",
+      "comments": {
+        "prerelease": [
+          {
+            "author": "msaljsbuilds@microsoft.com",
+            "package": "@azure/msal-browser",
+            "commit": "80df187338c226d1bb784dff563bb2f49295a78f",
+            "comment": "Mark package for prerelease (alpha)"
+          }
+        ],
+        "minor": [
+          {
+            "author": "shen.jian@live.com",
+            "package": "@azure/msal-browser",
+            "commit": "c64a91d46ca5f358dd0bc1a33722a4e06d441282",
+            "comment": "Support authentication method registration during Sign-In, #8007"
+          },
+          {
+            "author": "kshabelko@microsoft.com",
+            "package": "@azure/msal-browser",
+            "commit": "c5741e8115b1685d315c1decfb7081f5e9a8e14b",
+            "comment": "Pass \"forceRefresh\" param to NAA bridge #8052"
+          },
+          {
+            "author": "yongdiwang@microsoft.com",
+            "package": "@azure/msal-browser",
+            "commit": "c914f853de304b7dba075a31ddbf3a7cbdef6b47",
+            "comment": "Add extraQueryParams for api calls #7974"
+          },
+          {
+            "author": "shylasummers@microsoft.com",
+            "package": "@azure/msal-browser",
+            "commit": "3fa8bbb8bda3f6efcf7692c6bdfbf7b7a1f59869",
+            "comment": "Refactor AccountEntity into type #7674"
+          },
+          {
+            "author": "shen.jian@live.com",
+            "package": "@azure/msal-browser",
+            "commit": "3fa8bbb8bda3f6efcf7692c6bdfbf7b7a1f59869",
+            "comment": "Add native authentication feaetures for the external ID"
+          },
+          {
+            "author": "kshabelko@microsoft.com",
+            "package": "@azure/msal-browser",
+            "commit": "3fa8bbb8bda3f6efcf7692c6bdfbf7b7a1f59869",
+            "comment": "Decompose nested constants #7782"
+          },
+          {
+            "author": "thomas.norling@microsoft.com",
+            "package": "@azure/msal-browser",
+            "commit": "3fa8bbb8bda3f6efcf7692c6bdfbf7b7a1f59869",
+            "comment": "Remove access tokens when cache quota is exceeded #7865"
+          },
+          {
+            "author": "kshabelko@microsoft.com",
+            "package": "@azure/msal-browser",
+            "commit": "3fa8bbb8bda3f6efcf7692c6bdfbf7b7a1f59869",
+            "comment": "Decompose nested telemetry events #7818"
+          },
+          {
+            "author": "yongdiwang@microsoft.com",
+            "package": "@azure/msal-browser",
+            "commit": "3fa8bbb8bda3f6efcf7692c6bdfbf7b7a1f59869",
+            "comment": "Add support for custom claims and password change required error, #7955"
+          },
+          {
+            "author": "kshabelko@microsoft.com",
+            "package": "@azure/msal-browser",
+            "commit": "3fa8bbb8bda3f6efcf7692c6bdfbf7b7a1f59869",
+            "comment": "Format logging strings for future minification #7999"
+          },
+          {
+            "author": "hemoral@microsoft.com",
+            "package": "@azure/msal-browser",
+            "commit": "3fa8bbb8bda3f6efcf7692c6bdfbf7b7a1f59869",
+            "comment": "Update AccountInfo construction to include tenant-specific claims #7978"
+          },
+          {
+            "author": "kshabelko@microsoft.com",
+            "package": "@azure/msal-browser",
+            "commit": "3fa8bbb8bda3f6efcf7692c6bdfbf7b7a1f59869",
+            "comment": "Remove queue time instrumentation #7747"
+          },
+          {
+            "author": "kshabelko@microsoft.com",
+            "package": "@azure/msal-browser",
+            "commit": "3fa8bbb8bda3f6efcf7692c6bdfbf7b7a1f59869",
+            "comment": "Instrument timed out and cancelled redirects #7989"
+          },
+          {
+            "author": "thomas.norling@microsoft.com",
+            "package": "@azure/msal-browser",
+            "commit": "3fa8bbb8bda3f6efcf7692c6bdfbf7b7a1f59869",
+            "comment": "Cache upgrade & rollback support"
+          },
+          {
+            "author": "kshabelko@microsoft.com",
+            "package": "@azure/msal-browser",
+            "commit": "3fa8bbb8bda3f6efcf7692c6bdfbf7b7a1f59869",
+            "comment": "Move auth error messages out of the bundle #7744"
+          }
+        ],
+        "patch": [
+          {
+            "author": "dasau@microsoft.com",
+            "package": "@azure/msal-browser",
+            "commit": "c02acb886eaccd8c90a253bfaf719937724bece1",
+            "comment": "Fix exception when using claims with Nested App Auth in JS Runtime environment (#8053)"
+          },
+          {
+            "author": "kshabelko@microsoft.com",
+            "package": "@azure/msal-browser",
+            "commit": "e89c75d59614a852daf740451755d5e433c69ef0",
+            "comment": "Clean up BroadcastChannel resources to fix hanging tests #8045"
+          },
+          {
+            "author": "hemoral@microsoft.com",
+            "package": "@azure/msal-browser",
+            "commit": "3fa8bbb8bda3f6efcf7692c6bdfbf7b7a1f59869",
+            "comment": "Address standalone function refactoring feedback #7992"
+          },
+          {
+            "author": "hemoral@microsoft.com",
+            "package": "@azure/msal-browser",
+            "commit": "3fa8bbb8bda3f6efcf7692c6bdfbf7b7a1f59869",
+            "comment": "Standalone functions in PCA #7810"
+          },
+          {
+            "author": "joarroyo@microsoft.com",
+            "package": "@azure/msal-browser",
+            "commit": "3fa8bbb8bda3f6efcf7692c6bdfbf7b7a1f59869",
+            "comment": "Fix v4 merge errors #7726"
+          },
+          {
+            "author": "yongdiwang@microsoft.com",
+            "package": "@azure/msal-browser",
+            "commit": "3fa8bbb8bda3f6efcf7692c6bdfbf7b7a1f59869",
+            "comment": "Backward compatibility support #7962"
+          },
+          {
+            "author": "lalimasharda@microsoft.com",
+            "package": "@azure/msal-browser",
+            "commit": "3fa8bbb8bda3f6efcf7692c6bdfbf7b7a1f59869",
+            "comment": "Logger statements updated #7825"
+          },
+          {
+            "author": "shylasummers@microsoft.com",
+            "package": "@azure/msal-browser",
+            "commit": "3fa8bbb8bda3f6efcf7692c6bdfbf7b7a1f59869",
+            "comment": "Rename fromNativeBroker to fromPlatformBroker #7940"
+          },
+          {
+            "author": "copilot@github.com",
+            "package": "@azure/msal-browser",
+            "commit": "3fa8bbb8bda3f6efcf7692c6bdfbf7b7a1f59869",
+            "comment": "Fix redirect loop when URLs contain encoded apostrophes in MSAL Angular standalone components (#7636)"
+          },
+          {
+            "author": "shylasummers@microsoft.com",
+            "package": "@azure/msal-browser",
+            "commit": "3fa8bbb8bda3f6efcf7692c6bdfbf7b7a1f59869",
+            "comment": "add brokered_request_success event type"
+          },
+          {
+            "author": "thomas.norling@microsoft.com",
+            "package": "@azure/msal-browser",
+            "commit": "3fa8bbb8bda3f6efcf7692c6bdfbf7b7a1f59869",
+            "comment": "Throw timeout error in acquireTokenRedirect if the redirect doesn't happen #7867"
+          },
+          {
+            "author": "thomas.norling@microsoft.com",
+            "package": "@azure/msal-browser",
+            "commit": "3fa8bbb8bda3f6efcf7692c6bdfbf7b7a1f59869",
+            "comment": "Add BrokerConnectionEvent to exports"
+          },
+          {
+            "author": "lalimasharda@microsoft.com",
+            "package": "@azure/msal-browser",
+            "commit": "3fa8bbb8bda3f6efcf7692c6bdfbf7b7a1f59869",
+            "comment": "Adding new UX_NOT_ALLOWED suberror under InteractionRequired error type #7844"
+          },
+          {
+            "author": "thomas.norling@microsoft.com",
+            "package": "@azure/msal-browser",
+            "commit": "3fa8bbb8bda3f6efcf7692c6bdfbf7b7a1f59869",
+            "comment": "remove access tokens synchronously"
+          },
+          {
+            "author": "thomas.norling@microsoft.com",
+            "package": "@azure/msal-browser",
+            "commit": "3fa8bbb8bda3f6efcf7692c6bdfbf7b7a1f59869",
+            "comment": "Upgrade/rollback telemetry #7738"
+          },
+          {
+            "author": "thomas.norling@microsoft.com",
+            "package": "@azure/msal-browser",
+            "commit": "3fa8bbb8bda3f6efcf7692c6bdfbf7b7a1f59869",
+            "comment": "Export client capabilities helper"
+          }
+        ],
+        "major": [
+          {
+            "author": "shylasummers@microsoft.com",
+            "package": "@azure/msal-browser",
+            "commit": "3fa8bbb8bda3f6efcf7692c6bdfbf7b7a1f59869",
+            "comment": "Remove deprecated functions and parameters"
+          },
+          {
+            "author": "joarroyo@microsoft.com",
+            "package": "@azure/msal-browser",
+            "commit": "3fa8bbb8bda3f6efcf7692c6bdfbf7b7a1f59869",
+            "comment": "Configuration changes to BrowserAuthOptions #7695"
+          },
+          {
+            "author": "joarroyo@microsoft.com",
+            "package": "@azure/msal-browser",
+            "commit": "3fa8bbb8bda3f6efcf7692c6bdfbf7b7a1f59869",
+            "comment": "Configuration changes to CacheOptions #7697"
+          },
+          {
+            "author": "shylasummers@microsoft.com",
+            "package": "@azure/msal-browser",
+            "commit": "3fa8bbb8bda3f6efcf7692c6bdfbf7b7a1f59869",
+            "comment": "Move loadExternalTokens out of PCA. #7828"
+          },
+          {
+            "author": "hemoral@microsoft.com",
+            "package": "@azure/msal-browser",
+            "commit": "3fa8bbb8bda3f6efcf7692c6bdfbf7b7a1f59869",
+            "comment": "Remove claims-based caching cleanup code"
+          },
+          {
+            "author": "hemoral@microsoft.com",
+            "package": "@azure/msal-browser",
+            "commit": "3fa8bbb8bda3f6efcf7692c6bdfbf7b7a1f59869",
+            "comment": "Move navigateToLoginRequestUrl to request config"
+          },
+          {
+            "author": "shylasummers@microsoft.com",
+            "package": "@azure/msal-browser",
+            "commit": "3fa8bbb8bda3f6efcf7692c6bdfbf7b7a1f59869",
+            "comment": "Remove encodeExtraQueryParams from config #7701"
+          },
+          {
+            "author": "joarroyo@microsoft.com",
+            "package": "@azure/msal-browser",
+            "commit": "3fa8bbb8bda3f6efcf7692c6bdfbf7b7a1f59869",
+            "comment": "Changes `asyncPopups` to `navigatePopups` in Configuration #7812"
+          },
+          {
+            "author": "beachball",
+            "package": "@azure/msal-browser",
+            "comment": "Bump @azure/msal-common to v15.7.1-alpha.0",
+            "commit": "not available"
+          },
+          {
+            "author": "beachball",
+            "package": "@azure/msal-browser",
+            "comment": "Bump eslint-config-msal to v0.0.0",
+            "commit": "not available"
+          },
+          {
+            "author": "beachball",
+            "package": "@azure/msal-browser",
+            "comment": "Bump msal-test-utils to v0.0.1",
+            "commit": "not available"
+          },
+          {
+            "author": "beachball",
+            "package": "@azure/msal-browser",
+            "comment": "Bump rollup-msal to v0.0.0",
+            "commit": "not available"
+          }
+        ],
+        "none": [
+          {
+            "author": "hemoral@microsoft.com",
+            "package": "@azure/msal-browser",
+            "commit": "3fa8bbb8bda3f6efcf7692c6bdfbf7b7a1f59869",
+            "comment": "Update from v4 dev"
+          },
+          {
+            "author": "joarroyo@microsoft.com",
+            "package": "@azure/msal-browser",
+            "commit": "3fa8bbb8bda3f6efcf7692c6bdfbf7b7a1f59869",
+            "comment": "Merge dev into v5 #7808"
+          },
+          {
+            "author": "joarroyo@microsoft.com",
+            "package": "@azure/msal-browser",
+            "commit": "3fa8bbb8bda3f6efcf7692c6bdfbf7b7a1f59869",
+            "comment": "Allow major change types for v5 updates #7647"
+          },
+          {
+            "author": "joarroyo@microsoft.com",
+            "package": "@azure/msal-browser",
+            "commit": "3fa8bbb8bda3f6efcf7692c6bdfbf7b7a1f59869",
+            "comment": "Merge dev changes to v5 branch #7748"
+          },
+          {
+            "author": "jiashen@microsoft.com",
+            "package": "@azure/msal-browser",
+            "commit": "3fa8bbb8bda3f6efcf7692c6bdfbf7b7a1f59869",
+            "comment": "Improve the custom auth unit tests #7955"
+          }
+        ]
+      }
+    },
+    {
       "date": "Tue, 10 Jun 2025 20:38:38 GMT",
       "version": "4.13.1",
       "tag": "@azure/msal-browser_v4.13.1",

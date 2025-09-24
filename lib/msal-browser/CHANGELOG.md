@@ -1,8 +1,68 @@
 # Change Log - @azure/msal-browser
 
-<!-- This log was last generated on Tue, 10 Jun 2025 20:38:38 GMT and should not be manually modified. -->
+<!-- This log was last generated on Wed, 24 Sep 2025 21:48:58 GMT and should not be manually modified. -->
 
 <!-- Start content -->
+
+## 4.13.2-alpha.0
+
+Wed, 24 Sep 2025 21:48:58 GMT
+
+### Major changes
+
+- Remove deprecated functions and parameters (shylasummers@microsoft.com)
+- Configuration changes to BrowserAuthOptions #7695 (joarroyo@microsoft.com)
+- Configuration changes to CacheOptions #7697 (joarroyo@microsoft.com)
+- Move loadExternalTokens out of PCA. #7828 (shylasummers@microsoft.com)
+- Remove claims-based caching cleanup code (hemoral@microsoft.com)
+- Move navigateToLoginRequestUrl to request config (hemoral@microsoft.com)
+- Remove encodeExtraQueryParams from config #7701 (shylasummers@microsoft.com)
+- Changes `asyncPopups` to `navigatePopups` in Configuration #7812 (joarroyo@microsoft.com)
+- Bump @azure/msal-common to v15.7.1-alpha.0
+- Bump eslint-config-msal to v0.0.0
+- Bump msal-test-utils to v0.0.1
+- Bump rollup-msal to v0.0.0
+
+### Minor changes
+
+- Support authentication method registration during Sign-In, #8007 (shen.jian@live.com)
+- Pass "forceRefresh" param to NAA bridge #8052 (kshabelko@microsoft.com)
+- Add extraQueryParams for api calls #7974 (yongdiwang@microsoft.com)
+- Refactor AccountEntity into type #7674 (shylasummers@microsoft.com)
+- Add native authentication feaetures for the external ID (shen.jian@live.com)
+- Decompose nested constants #7782 (kshabelko@microsoft.com)
+- Remove access tokens when cache quota is exceeded #7865 (thomas.norling@microsoft.com)
+- Decompose nested telemetry events #7818 (kshabelko@microsoft.com)
+- Add support for custom claims and password change required error, #7955 (yongdiwang@microsoft.com)
+- Format logging strings for future minification #7999 (kshabelko@microsoft.com)
+- Update AccountInfo construction to include tenant-specific claims #7978 (hemoral@microsoft.com)
+- Remove queue time instrumentation #7747 (kshabelko@microsoft.com)
+- Instrument timed out and cancelled redirects #7989 (kshabelko@microsoft.com)
+- Cache upgrade & rollback support (thomas.norling@microsoft.com)
+- Move auth error messages out of the bundle #7744 (kshabelko@microsoft.com)
+
+### Patches
+
+- Fix exception when using claims with Nested App Auth in JS Runtime environment (#8053) (dasau@microsoft.com)
+- Clean up BroadcastChannel resources to fix hanging tests #8045 (kshabelko@microsoft.com)
+- Address standalone function refactoring feedback #7992 (hemoral@microsoft.com)
+- Standalone functions in PCA #7810 (hemoral@microsoft.com)
+- Fix v4 merge errors #7726 (joarroyo@microsoft.com)
+- Backward compatibility support #7962 (yongdiwang@microsoft.com)
+- Logger statements updated #7825 (lalimasharda@microsoft.com)
+- Rename fromNativeBroker to fromPlatformBroker #7940 (shylasummers@microsoft.com)
+- Fix redirect loop when URLs contain encoded apostrophes in MSAL Angular standalone components (#7636) (copilot@github.com)
+- add brokered_request_success event type (shylasummers@microsoft.com)
+- Throw timeout error in acquireTokenRedirect if the redirect doesn't happen #7867 (thomas.norling@microsoft.com)
+- Add BrokerConnectionEvent to exports (thomas.norling@microsoft.com)
+- Adding new UX_NOT_ALLOWED suberror under InteractionRequired error type #7844 (lalimasharda@microsoft.com)
+- remove access tokens synchronously (thomas.norling@microsoft.com)
+- Upgrade/rollback telemetry #7738 (thomas.norling@microsoft.com)
+- Export client capabilities helper (thomas.norling@microsoft.com)
+
+### Changes
+
+- Mark package for prerelease (alpha) (msaljsbuilds@microsoft.com)
 
 ## 4.13.1
 

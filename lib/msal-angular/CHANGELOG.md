@@ -1,8 +1,34 @@
 # Change Log - @azure/msal-angular
 
-<!-- This log was last generated on Tue, 06 May 2025 22:47:43 GMT and should not be manually modified. -->
+<!-- This log was last generated on Wed, 24 Sep 2025 21:48:58 GMT and should not be manually modified. -->
 
 <!-- Start content -->
+
+## 4.0.13-alpha.0
+
+Wed, 24 Sep 2025 21:48:58 GMT
+
+### Major changes
+
+- Update handleRedirectPromise signature to consolidate hash into options type (hemoral@microsoft.com)
+- Remove deprecated functions and parameters (shylasummers@microsoft.com)
+- Upgrade MSAL Angular to Angular 19 (shylasummers@microsoft.com)
+- Drop support for Angular 17 and below, add support for Angular 20 (thomas.norling@microsoft.com)
+- dx: Fix InjectionToken types to allow new Angular 14+ inject(TOKEN) syntax. (bradkovach@gmail.com)
+- Bump @azure/msal-browser to v4.13.2-alpha.0
+- Bump eslint-config-msal to v0.0.0
+
+### Minor changes
+
+- Update rxjs dependency #7726 (joarroyo@microsoft.com)
+
+### Patches
+
+- Remove legacy APIs (shylasummers@microsoft.com)
+
+### Changes
+
+- Mark package for prerelease (alpha) (msaljsbuilds@microsoft.com)
 
 ## 4.0.12
 

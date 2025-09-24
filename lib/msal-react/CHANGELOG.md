@@ -1,8 +1,31 @@
 # Change Log - @azure/msal-react
 
-<!-- This log was last generated on Tue, 06 May 2025 22:47:43 GMT and should not be manually modified. -->
+<!-- This log was last generated on Wed, 24 Sep 2025 21:48:59 GMT and should not be manually modified. -->
 
 <!-- Start content -->
+
+## 3.0.13-alpha.0
+
+Wed, 24 Sep 2025 21:48:59 GMT
+
+### Major changes
+
+- Remove support for old versions of Node and React #8014 (shylasummers@microsoft.com)
+- Bump @azure/msal-browser to v4.13.2-alpha.0
+- Bump eslint-config-msal to v0.0.0
+- Bump msal-test-utils to v0.0.1
+
+### Minor changes
+
+- Format logging strings for future minification #7999 (kshabelko@microsoft.com)
+
+### Patches
+
+- Refactor AccountEntity into type #7674 (shylasummers@microsoft.com)
+
+### Changes
+
+- Mark package for prerelease (alpha) (msaljsbuilds@microsoft.com)
 
 ## 3.0.12
 

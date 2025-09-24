@@ -2,6 +2,215 @@
   "name": "@azure/msal-common",
   "entries": [
     {
+      "date": "Wed, 24 Sep 2025 21:48:58 GMT",
+      "version": "15.7.1-alpha.0",
+      "tag": "@azure/msal-common_v15.7.1-alpha.0",
+      "comments": {
+        "prerelease": [
+          {
+            "author": "msaljsbuilds@microsoft.com",
+            "package": "@azure/msal-common",
+            "commit": "80df187338c226d1bb784dff563bb2f49295a78f",
+            "comment": "Mark package for prerelease (alpha)"
+          }
+        ],
+        "minor": [
+          {
+            "author": "thomas.norling@microsoft.com",
+            "package": "@azure/msal-common",
+            "commit": "3fa8bbb8bda3f6efcf7692c6bdfbf7b7a1f59869",
+            "comment": "Add correlationIds to cache APIs #7865"
+          },
+          {
+            "author": "kshabelko@microsoft.com",
+            "package": "@azure/msal-common",
+            "commit": "3fa8bbb8bda3f6efcf7692c6bdfbf7b7a1f59869",
+            "comment": "Remove queue time instrumentation #7747"
+          },
+          {
+            "author": "joarroyo@microsoft.com",
+            "package": "@azure/msal-common",
+            "commit": "3fa8bbb8bda3f6efcf7692c6bdfbf7b7a1f59869",
+            "comment": "Deprecate claimsBasedCachingEnabled as part of Configuration change #7697"
+          },
+          {
+            "author": "kshabelko@microsoft.com",
+            "package": "@azure/msal-common",
+            "commit": "3fa8bbb8bda3f6efcf7692c6bdfbf7b7a1f59869",
+            "comment": "Create eslint rule to check all error codes are documented #7860"
+          },
+          {
+            "author": "kshabelko@microsoft.com",
+            "package": "@azure/msal-common",
+            "commit": "3fa8bbb8bda3f6efcf7692c6bdfbf7b7a1f59869",
+            "comment": "Decompose nested telemetry events #7818"
+          },
+          {
+            "author": "kshabelko@microsoft.com",
+            "package": "@azure/msal-common",
+            "commit": "3fa8bbb8bda3f6efcf7692c6bdfbf7b7a1f59869",
+            "comment": "Decompose nested constants #7782"
+          },
+          {
+            "author": "thomas.norling@microsoft.com",
+            "package": "@azure/msal-common",
+            "commit": "3fa8bbb8bda3f6efcf7692c6bdfbf7b7a1f59869",
+            "comment": "Cache upgrade & rollback support"
+          },
+          {
+            "author": "kshabelko@microsoft.com",
+            "package": "@azure/msal-common",
+            "commit": "3fa8bbb8bda3f6efcf7692c6bdfbf7b7a1f59869",
+            "comment": "Format logging strings for future minification #7999"
+          },
+          {
+            "author": "kshabelko@microsoft.com",
+            "package": "@azure/msal-common",
+            "commit": "3fa8bbb8bda3f6efcf7692c6bdfbf7b7a1f59869",
+            "comment": "Move auth error messages out of the bundle #7744"
+          },
+          {
+            "author": "kshabelko@microsoft.com",
+            "package": "@azure/msal-common",
+            "commit": "3fa8bbb8bda3f6efcf7692c6bdfbf7b7a1f59869",
+            "comment": "Instrument timed out and cancelled redirects #7989"
+          },
+          {
+            "author": "hemoral@microsoft.com",
+            "package": "@azure/msal-common",
+            "commit": "3fa8bbb8bda3f6efcf7692c6bdfbf7b7a1f59869",
+            "comment": "Update AccountInfo construction to include tenant-specific claims #7978"
+          }
+        ],
+        "major": [
+          {
+            "author": "shylasummers@microsoft.com",
+            "package": "@azure/msal-common",
+            "commit": "3fa8bbb8bda3f6efcf7692c6bdfbf7b7a1f59869",
+            "comment": "Refactor AccountEntity into type #7674"
+          },
+          {
+            "author": "shylasummers@microsoft.com",
+            "package": "@azure/msal-common",
+            "commit": "3fa8bbb8bda3f6efcf7692c6bdfbf7b7a1f59869",
+            "comment": "Remove deprecated functions and parameters"
+          },
+          {
+            "author": "joarroyo@microsoft.com",
+            "package": "@azure/msal-common",
+            "commit": "3fa8bbb8bda3f6efcf7692c6bdfbf7b7a1f59869",
+            "comment": "Move requests from MSAL Common to MSAL Node #7790"
+          },
+          {
+            "author": "joarroyo@microsoft.com",
+            "package": "@azure/msal-common",
+            "commit": "3fa8bbb8bda3f6efcf7692c6bdfbf7b7a1f59869",
+            "comment": "Configuration changes to AuthOptions #7695"
+          },
+          {
+            "author": "shylasummers@microsoft.com",
+            "package": "@azure/msal-common",
+            "commit": "3fa8bbb8bda3f6efcf7692c6bdfbf7b7a1f59869",
+            "comment": "Remove encodeExtraQueryParams from config #7701"
+          },
+          {
+            "author": "shylasummers@microsoft.com",
+            "package": "@azure/msal-common",
+            "commit": "3fa8bbb8bda3f6efcf7692c6bdfbf7b7a1f59869",
+            "comment": "Rename fromNativeBroker to fromPlatformBroker #7940"
+          },
+          {
+            "author": "hemoral@microsoft.com",
+            "package": "@azure/msal-common",
+            "commit": "3fa8bbb8bda3f6efcf7692c6bdfbf7b7a1f59869",
+            "comment": "Remove all requested claims references"
+          },
+          {
+            "author": "beachball",
+            "package": "@azure/msal-common",
+            "comment": "Bump eslint-config-msal to v0.0.0",
+            "commit": "not available"
+          },
+          {
+            "author": "beachball",
+            "package": "@azure/msal-common",
+            "comment": "Bump msal-test-utils to v0.0.1",
+            "commit": "not available"
+          },
+          {
+            "author": "beachball",
+            "package": "@azure/msal-common",
+            "comment": "Bump rollup-msal to v0.0.0",
+            "commit": "not available"
+          }
+        ],
+        "patch": [
+          {
+            "author": "copilot@github.com",
+            "package": "@azure/msal-common",
+            "commit": "3fa8bbb8bda3f6efcf7692c6bdfbf7b7a1f59869",
+            "comment": "Add normalizeUrlForComparison utility function to handle URL encoding consistently (#7636)"
+          },
+          {
+            "author": "lalimasharda@microsoft.com",
+            "package": "@azure/msal-common",
+            "commit": "3fa8bbb8bda3f6efcf7692c6bdfbf7b7a1f59869",
+            "comment": "Adding new UX_NOT_ALLOWED suberror under InteractionRequired error type #7844"
+          },
+          {
+            "author": "thomas.norling@microsoft.com",
+            "package": "@azure/msal-common",
+            "commit": "3fa8bbb8bda3f6efcf7692c6bdfbf7b7a1f59869",
+            "comment": "Remove RequestValidator class"
+          },
+          {
+            "author": "thomas.norling@microsoft.com",
+            "package": "@azure/msal-common",
+            "commit": "3fa8bbb8bda3f6efcf7692c6bdfbf7b7a1f59869",
+            "comment": "remove access tokens synchronously"
+          },
+          {
+            "author": "joarroyo@microsoft.com",
+            "package": "@azure/msal-common",
+            "commit": "3fa8bbb8bda3f6efcf7692c6bdfbf7b7a1f59869",
+            "comment": "Fix v4 merge errors #7726"
+          },
+          {
+            "author": "198982749+Copilot@users.noreply.github.com",
+            "package": "@azure/msal-common",
+            "commit": "3fa8bbb8bda3f6efcf7692c6bdfbf7b7a1f59869",
+            "comment": "Fix cache not used for getting token if scopes are empty (PR #7121)"
+          },
+          {
+            "author": "thomas.norling@microsoft.com",
+            "package": "@azure/msal-common",
+            "commit": "3fa8bbb8bda3f6efcf7692c6bdfbf7b7a1f59869",
+            "comment": "Upgrade/rollback telemetry #7738"
+          }
+        ],
+        "none": [
+          {
+            "author": "joarroyo@microsoft.com",
+            "package": "@azure/msal-common",
+            "commit": "3fa8bbb8bda3f6efcf7692c6bdfbf7b7a1f59869",
+            "comment": "Merge dev changes to v5 branch #7748"
+          },
+          {
+            "author": "joarroyo@microsoft.com",
+            "package": "@azure/msal-common",
+            "commit": "3fa8bbb8bda3f6efcf7692c6bdfbf7b7a1f59869",
+            "comment": "Merge dev into v5 #7808"
+          },
+          {
+            "author": "joarroyo@microsoft.com",
+            "package": "@azure/msal-common",
+            "commit": "3fa8bbb8bda3f6efcf7692c6bdfbf7b7a1f59869",
+            "comment": "Allow major change types for v5 updates #7647"
+          }
+        ]
+      }
+    },
+    {
       "date": "Fri, 30 May 2025 22:36:44 GMT",
       "version": "15.7.0",
       "tag": "@azure/msal-common_v15.7.0",

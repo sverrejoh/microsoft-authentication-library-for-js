@@ -2,6 +2,101 @@
   "name": "@azure/msal-angular",
   "entries": [
     {
+      "date": "Wed, 24 Sep 2025 21:48:58 GMT",
+      "version": "4.0.13-alpha.0",
+      "tag": "@azure/msal-angular_v4.0.13-alpha.0",
+      "comments": {
+        "prerelease": [
+          {
+            "author": "msaljsbuilds@microsoft.com",
+            "package": "@azure/msal-angular",
+            "commit": "80df187338c226d1bb784dff563bb2f49295a78f",
+            "comment": "Mark package for prerelease (alpha)"
+          }
+        ],
+        "none": [
+          {
+            "author": "shylasummers@microsoft.com",
+            "package": "@azure/msal-angular",
+            "commit": "3fa8bbb8bda3f6efcf7692c6bdfbf7b7a1f59869",
+            "comment": "Update build:all:prod"
+          },
+          {
+            "author": "joarroyo@microsoft.com",
+            "package": "@azure/msal-angular",
+            "commit": "3fa8bbb8bda3f6efcf7692c6bdfbf7b7a1f59869",
+            "comment": "Allow major change types for v5 updates #7647"
+          },
+          {
+            "author": "joarroyo@microsoft.com",
+            "package": "@azure/msal-angular",
+            "commit": "3fa8bbb8bda3f6efcf7692c6bdfbf7b7a1f59869",
+            "comment": "Merge dev changes to v5 branch #7748"
+          }
+        ],
+        "patch": [
+          {
+            "author": "shylasummers@microsoft.com",
+            "package": "@azure/msal-angular",
+            "commit": "3fa8bbb8bda3f6efcf7692c6bdfbf7b7a1f59869",
+            "comment": "Remove legacy APIs"
+          }
+        ],
+        "minor": [
+          {
+            "author": "joarroyo@microsoft.com",
+            "package": "@azure/msal-angular",
+            "commit": "3fa8bbb8bda3f6efcf7692c6bdfbf7b7a1f59869",
+            "comment": "Update rxjs dependency #7726"
+          }
+        ],
+        "major": [
+          {
+            "author": "hemoral@microsoft.com",
+            "package": "@azure/msal-angular",
+            "commit": "3fa8bbb8bda3f6efcf7692c6bdfbf7b7a1f59869",
+            "comment": "Update handleRedirectPromise signature to consolidate hash into options type"
+          },
+          {
+            "author": "shylasummers@microsoft.com",
+            "package": "@azure/msal-angular",
+            "commit": "3fa8bbb8bda3f6efcf7692c6bdfbf7b7a1f59869",
+            "comment": "Remove deprecated functions and parameters"
+          },
+          {
+            "author": "shylasummers@microsoft.com",
+            "package": "@azure/msal-angular",
+            "commit": "3fa8bbb8bda3f6efcf7692c6bdfbf7b7a1f59869",
+            "comment": "Upgrade MSAL Angular to Angular 19"
+          },
+          {
+            "author": "thomas.norling@microsoft.com",
+            "package": "@azure/msal-angular",
+            "commit": "3fa8bbb8bda3f6efcf7692c6bdfbf7b7a1f59869",
+            "comment": "Drop support for Angular 17 and below, add support for Angular 20"
+          },
+          {
+            "author": "bradkovach@gmail.com",
+            "package": "@azure/msal-angular",
+            "commit": "3fa8bbb8bda3f6efcf7692c6bdfbf7b7a1f59869",
+            "comment": "dx: Fix InjectionToken types to allow new Angular 14+ inject(TOKEN) syntax."
+          },
+          {
+            "author": "beachball",
+            "package": "@azure/msal-angular",
+            "comment": "Bump @azure/msal-browser to v4.13.2-alpha.0",
+            "commit": "not available"
+          },
+          {
+            "author": "beachball",
+            "package": "@azure/msal-angular",
+            "comment": "Bump eslint-config-msal to v0.0.0",
+            "commit": "not available"
+          }
+        ]
+      }
+    },
+    {
       "date": "Tue, 06 May 2025 22:47:43 GMT",
       "version": "4.0.12",
       "tag": "@azure/msal-angular_v4.0.12",
