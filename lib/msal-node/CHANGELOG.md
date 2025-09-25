@@ -1,8 +1,45 @@
 # Change Log - @azure/msal-node
 
-<!-- This log was last generated on Fri, 30 May 2025 22:36:44 GMT and should not be manually modified. -->
+<!-- This log was last generated on Thu, 25 Sep 2025 18:03:11 GMT and should not be manually modified. -->
 
 <!-- Start content -->
+
+## 3.6.1-alpha.0
+
+Thu, 25 Sep 2025 18:03:11 GMT
+
+### Major changes
+
+- Remove deprecated functions and parameters (shylasummers@microsoft.com)
+- Configuration changes to NodeAuthOptions #7695 (joarroyo@microsoft.com)
+- Remove support for old versions of Node and React #8014 (shylasummers@microsoft.com)
+- Remove encodeExtraQueryParams from config #7701 (shylasummers@microsoft.com)
+- Remove all requested claims references (hemoral@microsoft.com)
+- Drop support for Node 18 and below, add support for Node 24 (thomas.norling@microsoft.com)
+- Move requests from MSAL Common to MSAL Node #7790 (joarroyo@microsoft.com)
+- Bump @azure/msal-common to v15.7.1-alpha.0
+- Bump eslint-config-msal to v0.0.0
+- Bump rollup-msal to v0.0.0
+
+### Minor changes
+
+- Update internal cache key generation (thomas.norling@microsoft.com)
+- Create eslint rule to check all error codes are documented #7860 (kshabelko@microsoft.com)
+- Move auth error messages out of the bundle #7744 (kshabelko@microsoft.com)
+- Update AccountInfo construction to include tenant-specific claims #7978 (hemoral@microsoft.com)
+- Decompose nested constants #7782 (kshabelko@microsoft.com)
+- Add correlationIds to cache APIs #7865 (thomas.norling@microsoft.com)
+
+### Patches
+
+- Rename fromNativeBroker to fromPlatformBroker #7940 (shylasummers@microsoft.com)
+- remove access tokens synchronously (thomas.norling@microsoft.com)
+- Added support for DEFAULT_IDENTITY_CLIENT_ID environment variable in Machine Learning Managed Identity #7616 (rginsburg@microsoft.com)
+- Refactor AccountEntity into type #7674 (shylasummers@microsoft.com)
+
+### Changes
+
+- Mark package for prerelease (alpha) (msaljsbuilds@microsoft.com)
 
 ## 3.6.0
 

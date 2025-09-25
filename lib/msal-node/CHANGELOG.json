@@ -2,6 +2,167 @@
   "name": "@azure/msal-node",
   "entries": [
     {
+      "date": "Thu, 25 Sep 2025 18:03:11 GMT",
+      "version": "3.6.1-alpha.0",
+      "tag": "@azure/msal-node_v3.6.1-alpha.0",
+      "comments": {
+        "prerelease": [
+          {
+            "author": "msaljsbuilds@microsoft.com",
+            "package": "@azure/msal-node",
+            "commit": "c1dd29cd0f5ebc0d079a03f190e3349fb70444d8",
+            "comment": "Mark package for prerelease (alpha)"
+          }
+        ],
+        "none": [
+          {
+            "author": "joarroyo@microsoft.com",
+            "package": "@azure/msal-node",
+            "commit": "3fa8bbb8bda3f6efcf7692c6bdfbf7b7a1f59869",
+            "comment": "Merge dev changes to v5 branch #7748"
+          },
+          {
+            "author": "joarroyo@microsoft.com",
+            "package": "@azure/msal-node",
+            "commit": "3fa8bbb8bda3f6efcf7692c6bdfbf7b7a1f59869",
+            "comment": "Merge dev into v5 #7808"
+          },
+          {
+            "author": "joarroyo@microsoft.com",
+            "package": "@azure/msal-node",
+            "commit": "3fa8bbb8bda3f6efcf7692c6bdfbf7b7a1f59869",
+            "comment": "Allow major change types for v5 updates #7647"
+          }
+        ],
+        "major": [
+          {
+            "author": "shylasummers@microsoft.com",
+            "package": "@azure/msal-node",
+            "commit": "3fa8bbb8bda3f6efcf7692c6bdfbf7b7a1f59869",
+            "comment": "Remove deprecated functions and parameters"
+          },
+          {
+            "author": "joarroyo@microsoft.com",
+            "package": "@azure/msal-node",
+            "commit": "3fa8bbb8bda3f6efcf7692c6bdfbf7b7a1f59869",
+            "comment": "Configuration changes to NodeAuthOptions #7695"
+          },
+          {
+            "author": "shylasummers@microsoft.com",
+            "package": "@azure/msal-node",
+            "commit": "3fa8bbb8bda3f6efcf7692c6bdfbf7b7a1f59869",
+            "comment": "Remove support for old versions of Node and React #8014"
+          },
+          {
+            "author": "shylasummers@microsoft.com",
+            "package": "@azure/msal-node",
+            "commit": "3fa8bbb8bda3f6efcf7692c6bdfbf7b7a1f59869",
+            "comment": "Remove encodeExtraQueryParams from config #7701"
+          },
+          {
+            "author": "hemoral@microsoft.com",
+            "package": "@azure/msal-node",
+            "commit": "3fa8bbb8bda3f6efcf7692c6bdfbf7b7a1f59869",
+            "comment": "Remove all requested claims references"
+          },
+          {
+            "author": "thomas.norling@microsoft.com",
+            "package": "@azure/msal-node",
+            "commit": "3fa8bbb8bda3f6efcf7692c6bdfbf7b7a1f59869",
+            "comment": "Drop support for Node 18 and below, add support for Node 24"
+          },
+          {
+            "author": "joarroyo@microsoft.com",
+            "package": "@azure/msal-node",
+            "commit": "3fa8bbb8bda3f6efcf7692c6bdfbf7b7a1f59869",
+            "comment": "Move requests from MSAL Common to MSAL Node #7790"
+          },
+          {
+            "author": "beachball",
+            "package": "@azure/msal-node",
+            "comment": "Bump @azure/msal-common to v15.7.1-alpha.0",
+            "commit": "not available"
+          },
+          {
+            "author": "beachball",
+            "package": "@azure/msal-node",
+            "comment": "Bump eslint-config-msal to v0.0.0",
+            "commit": "not available"
+          },
+          {
+            "author": "beachball",
+            "package": "@azure/msal-node",
+            "comment": "Bump rollup-msal to v0.0.0",
+            "commit": "not available"
+          }
+        ],
+        "minor": [
+          {
+            "author": "thomas.norling@microsoft.com",
+            "package": "@azure/msal-node",
+            "commit": "3fa8bbb8bda3f6efcf7692c6bdfbf7b7a1f59869",
+            "comment": "Update internal cache key generation"
+          },
+          {
+            "author": "kshabelko@microsoft.com",
+            "package": "@azure/msal-node",
+            "commit": "3fa8bbb8bda3f6efcf7692c6bdfbf7b7a1f59869",
+            "comment": "Create eslint rule to check all error codes are documented #7860"
+          },
+          {
+            "author": "kshabelko@microsoft.com",
+            "package": "@azure/msal-node",
+            "commit": "3fa8bbb8bda3f6efcf7692c6bdfbf7b7a1f59869",
+            "comment": "Move auth error messages out of the bundle #7744"
+          },
+          {
+            "author": "hemoral@microsoft.com",
+            "package": "@azure/msal-node",
+            "commit": "3fa8bbb8bda3f6efcf7692c6bdfbf7b7a1f59869",
+            "comment": "Update AccountInfo construction to include tenant-specific claims #7978"
+          },
+          {
+            "author": "kshabelko@microsoft.com",
+            "package": "@azure/msal-node",
+            "commit": "3fa8bbb8bda3f6efcf7692c6bdfbf7b7a1f59869",
+            "comment": "Decompose nested constants #7782"
+          },
+          {
+            "author": "thomas.norling@microsoft.com",
+            "package": "@azure/msal-node",
+            "commit": "3fa8bbb8bda3f6efcf7692c6bdfbf7b7a1f59869",
+            "comment": "Add correlationIds to cache APIs #7865"
+          }
+        ],
+        "patch": [
+          {
+            "author": "shylasummers@microsoft.com",
+            "package": "@azure/msal-node",
+            "commit": "3fa8bbb8bda3f6efcf7692c6bdfbf7b7a1f59869",
+            "comment": "Rename fromNativeBroker to fromPlatformBroker #7940"
+          },
+          {
+            "author": "thomas.norling@microsoft.com",
+            "package": "@azure/msal-node",
+            "commit": "3fa8bbb8bda3f6efcf7692c6bdfbf7b7a1f59869",
+            "comment": "remove access tokens synchronously"
+          },
+          {
+            "author": "rginsburg@microsoft.com",
+            "package": "@azure/msal-node",
+            "commit": "3fa8bbb8bda3f6efcf7692c6bdfbf7b7a1f59869",
+            "comment": "Added support for DEFAULT_IDENTITY_CLIENT_ID environment variable in Machine Learning Managed Identity #7616"
+          },
+          {
+            "author": "shylasummers@microsoft.com",
+            "package": "@azure/msal-node",
+            "commit": "3fa8bbb8bda3f6efcf7692c6bdfbf7b7a1f59869",
+            "comment": "Refactor AccountEntity into type #7674"
+          }
+        ]
+      }
+    },
+    {
       "date": "Fri, 30 May 2025 22:36:44 GMT",
       "version": "3.6.0",
       "tag": "@azure/msal-node_v3.6.0",
