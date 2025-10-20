@@ -1,8 +1,34 @@
 # Change Log - @azure/msal-browser
 
-<!-- This log was last generated on Thu, 02 Oct 2025 21:58:42 GMT and should not be manually modified. -->
+<!-- This log was last generated on Mon, 20 Oct 2025 17:07:08 GMT and should not be manually modified. -->
 
 <!-- Start content -->
+
+## 5.0.0-alpha.1
+
+Mon, 20 Oct 2025 17:07:08 GMT
+
+### Major changes
+
+- Remove onRedirectNavigate from endSessionRequest #8066 (shylasummers@microsoft.com)
+- Bump @azure/msal-common to v16.0.0-alpha.1
+- Bump eslint-config-msal to v0.0.0
+- Bump msal-test-utils to v0.0.1
+- Bump rollup-msal to v0.0.0
+
+### Minor changes
+
+- Minify logging strings with rollup plugin #8000 (kshabelko@microsoft.com)
+- Instrument data boundary claim #8074 (kshabelko@microsoft.com)
+
+### Patches
+
+- [Native Auth] Fix the correlation id issue #8078 (shen.jian@live.com)
+
+### Changes
+
+- Mark package for prerelease (alpha) (msaljsbuilds@microsoft.com)
+- Bump to pre-release alpha (hemoral@microsoft.com)
 
 ## 5.0.0-alpha.0
 

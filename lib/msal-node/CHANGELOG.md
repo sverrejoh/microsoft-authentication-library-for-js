@@ -1,8 +1,24 @@
 # Change Log - @azure/msal-node
 
-<!-- This log was last generated on Thu, 02 Oct 2025 21:58:37 GMT and should not be manually modified. -->
+<!-- This log was last generated on Mon, 20 Oct 2025 17:07:08 GMT and should not be manually modified. -->
 
 <!-- Start content -->
+
+## 5.0.0-alpha.1
+
+Mon, 20 Oct 2025 17:07:08 GMT
+
+### Minor changes
+
+- Instrument data boundary claim #8074 (kshabelko@microsoft.com)
+- Bump @azure/msal-common to v16.0.0-alpha.1
+- Bump eslint-config-msal to v0.0.0
+- Bump rollup-msal to v0.0.0
+
+### Changes
+
+- Mark package for prerelease (alpha) (msaljsbuilds@microsoft.com)
+- Bump to pre-release alpha (hemoral@microsoft.com)
 
 ## 5.0.0-alpha.0
 

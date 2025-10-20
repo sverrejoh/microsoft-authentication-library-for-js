@@ -2,6 +2,39 @@
   "name": "@azure/msal-angular",
   "entries": [
     {
+      "date": "Mon, 20 Oct 2025 17:07:08 GMT",
+      "version": "5.0.0-alpha.1",
+      "tag": "@azure/msal-angular_v5.0.0-alpha.1",
+      "comments": {
+        "prerelease": [
+          {
+            "author": "msaljsbuilds@microsoft.com",
+            "package": "@azure/msal-angular",
+            "commit": "a8a758891fb6109a7994733a55c05bf89bb6e1bd",
+            "comment": "Mark package for prerelease (alpha)"
+          },
+          {
+            "author": "hemoral@microsoft.com",
+            "package": "@azure/msal-angular",
+            "commit": "64616b0b7f7f8c9b8e4b1170768233450e6cdf7f",
+            "comment": "Bump to pre-release alpha"
+          },
+          {
+            "author": "beachball",
+            "package": "@azure/msal-angular",
+            "comment": "Bump @azure/msal-browser to v5.0.0-alpha.1",
+            "commit": "not available"
+          },
+          {
+            "author": "beachball",
+            "package": "@azure/msal-angular",
+            "comment": "Bump eslint-config-msal to v0.0.0",
+            "commit": "not available"
+          }
+        ]
+      }
+    },
+    {
       "date": "Thu, 02 Oct 2025 21:58:46 GMT",
       "version": "5.0.0-alpha.0",
       "tag": "@azure/msal-angular_v5.0.0-alpha.0",
