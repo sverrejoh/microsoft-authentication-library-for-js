@@ -1,8 +1,21 @@
 # Change Log - @azure/msal-node-extensions
 
-<!-- This log was last generated on Thu, 02 Oct 2025 21:58:37 GMT and should not be manually modified. -->
+<!-- This log was last generated on Wed, 26 Nov 2025 19:44:02 GMT and should not be manually modified. -->
 
 <!-- Start content -->
+
+## 5.0.0-beta.0
+
+Wed, 26 Nov 2025 19:44:02 GMT
+
+### Changes
+
+- Mark package for prerelease (beta) (msaljsbuilds@microsoft.com)
+- Bump to pre-release alpha (hemoral@microsoft.com)
+- Bump @azure/msal-common to v16.0.0-beta.0
+- Bump eslint-config-msal to v0.0.0
+- Bump msal-test-utils to v0.0.1
+- Bump rollup-msal to v0.0.0
 
 ## 5.0.0-alpha.0
 
