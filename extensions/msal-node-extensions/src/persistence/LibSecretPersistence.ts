@@ -3,7 +3,7 @@
  * Licensed under the MIT License.
  */
 
-import keytar from "keytar";
+import { AsyncEntry } from "@napi-rs/keyring";
 import { FilePersistence } from "./FilePersistence.js";
 import { IPersistence } from "./IPersistence.js";
 import { PersistenceError } from "../error/PersistenceError.js";
@@ -58,11 +58,8 @@ export class LibSecretPersistence
 
     public async save(contents: string): Promise<void> {
         try {
-            await keytar.setPassword(
-                this.serviceName,
-                this.accountName,
-                contents
-            );
+            const entry = new AsyncEntry(this.serviceName, this.accountName);
+            await entry.setPassword(contents);
         } catch (err) {
             if (isNodeError(err)) {
                 throw PersistenceError.createLibSecretError(err.message);
@@ -76,7 +73,8 @@ export class LibSecretPersistence
 
     public async load(): Promise<string | null> {
         try {
-            return await keytar.getPassword(this.serviceName, this.accountName);
+            const entry = new AsyncEntry(this.serviceName, this.accountName);
+            return (await entry.getPassword()) ?? null;
         } catch (err) {
             if (isNodeError(err)) {
                 throw PersistenceError.createLibSecretError(err.message);
@@ -89,10 +87,8 @@ export class LibSecretPersistence
     public async delete(): Promise<boolean> {
         try {
             await this.filePersistence.delete();
-            return await keytar.deletePassword(
-                this.serviceName,
-                this.accountName
-            );
+            const entry = new AsyncEntry(this.serviceName, this.accountName);
+            return !!(await entry.deletePassword());
         } catch (err) {
             if (isNodeError(err)) {
                 throw PersistenceError.createLibSecretError(err.message);

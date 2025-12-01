@@ -1,0 +1,7 @@
+{
+  "type": "patch",
+  "comment": "Replace deprecated keytar with @napi-rs/keyring",
+  "packageName": "@azure/msal-node-extensions",
+  "email": "sverre.johansen@gmail.com",
+  "dependentChangeType": "patch"
+}

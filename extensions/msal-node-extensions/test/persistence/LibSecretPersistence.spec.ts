@@ -5,9 +5,18 @@
 
 import { LibSecretPersistence } from "../../src/persistence/LibSecretPersistence";
 import { FileSystemUtils } from "../util/FileSystemUtils";
-import { setPassword, getPassword, deletePassword } from "keytar";
 
-jest.mock("keytar");
+const mockSetPassword = jest.fn().mockResolvedValue(undefined);
+const mockGetPassword = jest.fn().mockResolvedValue(null);
+const mockDeletePassword = jest.fn().mockResolvedValue(true);
+
+jest.mock("@napi-rs/keyring", () => ({
+    AsyncEntry: jest.fn().mockImplementation(() => ({
+        setPassword: mockSetPassword,
+        getPassword: mockGetPassword,
+        deletePassword: mockDeletePassword,
+    })),
+}));
 
 describe("Test LibSecretPersistence", () => {
     const filePath = "./libsecret-test.json";
@@ -51,13 +60,9 @@ describe("Test LibSecretPersistence", () => {
         await persistence.load();
         await persistence.save(contents);
 
-        expect(setPassword).toHaveBeenCalledTimes(1);
-        expect(setPassword).toHaveBeenCalledWith(
-            serviceName,
-            accountName,
-            contents
-        );
-        expect(getPassword).toHaveBeenCalledTimes(1);
+        expect(mockSetPassword).toHaveBeenCalledTimes(1);
+        expect(mockSetPassword).toHaveBeenCalledWith(contents);
+        expect(mockGetPassword).toHaveBeenCalledTimes(1);
     });
 
     test("deletes persistence", async () => {
@@ -68,7 +73,7 @@ describe("Test LibSecretPersistence", () => {
         );
         await persistence.delete();
 
-        expect(deletePassword).toHaveBeenCalledTimes(1);
+        expect(mockDeletePassword).toHaveBeenCalledTimes(1);
         expect(await FileSystemUtils.doesFileExist(filePath)).toBe(false);
     });
 

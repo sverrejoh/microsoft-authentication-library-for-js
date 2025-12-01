@@ -68,7 +68,7 @@
   "dependencies": {
     "@azure/msal-common": "15.13.2",
     "@azure/msal-node-runtime": "^0.20.0",
-    "keytar": "^7.8.0"
+    "@napi-rs/keyring": "^1.1.9"
   },
   "devDependencies": {
     "@rollup/plugin-node-resolve": "^15.0.2",
